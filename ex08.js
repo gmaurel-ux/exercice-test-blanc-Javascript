@@ -1,6 +1,6 @@
 function isNationalIDValid(name, age, zip, password) {
 	if (
-        name =  &&
+        name   &&
         age >= 18 &&
         age <= 65 &&
         zip < 99999 &&
