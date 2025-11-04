@@ -1,5 +1,3 @@
-// ex01.js
-
 function greetings(firstname) {
 	return "Bienvenue," + firstname + " !";
 }
