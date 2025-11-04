@@ -1,5 +1,3 @@
-// ex00.js
-
 function multiplyNumber(a, b) {
 	return a * b;
 }
